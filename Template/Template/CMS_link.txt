@@ -1,0 +1,1 @@
+SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQLINYa4yyB-e96AZ1Fo-w27jIvy8jXkGbBgF8NiRYOnFX6vGNjZqGU8HYk2_4yC1tz4OMCrgSoMgsd/pub?gid=0&single=true&output=csv';
